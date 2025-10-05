@@ -16,6 +16,8 @@ Cleanup is as simple as running:
 ./cleanup.sh
 ```
 
+> If you want to run locally with kind, enter `dev` when the bootstrap script asks for the build env. If you are building for EKS enter `prod` as the env
+
 # UI Access
 
 [prometheus](http://localhost:9090)
