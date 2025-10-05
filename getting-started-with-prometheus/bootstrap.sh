@@ -13,5 +13,5 @@ if [ "$buildEnv" == "dev" ]; then
   kubectl port-forward service/prometheus -n prometheus 9090:http
 
 elif [ "$buildEnv" ]; then
-  echo "building prod"
+  eksctl create cluster -f eks/cluster-config.yaml
 fi

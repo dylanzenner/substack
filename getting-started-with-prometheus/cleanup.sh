@@ -8,5 +8,5 @@ fi
 if [ "$buildEnv" == "dev" ]; then
   kind delete cluster --name microservices
 elif [ "$buildEnv" == "prd" ]; then
-  echo "cleaning up production"
+  eksctl delete cluster -f eks/cluster-config.yaml --wait --disable-nodegroup-eviction
 fi

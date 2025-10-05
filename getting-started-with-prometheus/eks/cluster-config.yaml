@@ -4,4 +4,25 @@ metadata:
   name: microservices
   region: us-east-1
   version: 1.34
+  tags:
+    karpenter.sh/discovery: microservices
 
+karpenter:
+  version: '1.7.1'
+  createServiceAccount: true
+
+iam:
+  withOIDC: true
+
+# TODO: add managed node groups and addons
+
+accessConfig:
+  authenticationMode: API
+
+cloudWatch:
+  clusterLogging:
+    enableTypes: ["*"]
+    logRetentionInDays: 7
+
+zonalShiftConfig:
+  enabled: true
