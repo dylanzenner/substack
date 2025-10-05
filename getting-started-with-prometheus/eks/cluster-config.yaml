@@ -1,0 +1,7 @@
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+metadata:
+  name: microservices
+  region: us-east-1
+  version: 1.34
+
